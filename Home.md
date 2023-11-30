@@ -7,5 +7,5 @@ TODOs
   - [x] base58
 - [x] benchmarking
 - [ ] Implement Barrett reduction
-  - https://github.com/openssh/openssh-portable/blob/V_9_1_P1/sc25519.c#L51
+  - https://github.com/openssh/openssh-portable/blob/V_9_1_P1/fe25519.c#L196
 - [ ] https://eprint.iacr.org/2015/1060.pdf
