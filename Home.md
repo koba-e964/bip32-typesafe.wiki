@@ -2,6 +2,9 @@ Welcome to the bip32-typesafe wiki!
 
 TODOs
 
+- Implement the following:
+  - [ ] reading base58-encoded keys
+  - [ ] error handling in `compress`
 - Separate the following into packages:
   - [ ] secp256k1
   - [x] base58
