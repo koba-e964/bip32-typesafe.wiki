@@ -12,7 +12,7 @@ TODOs
 - [x] benchmarking
 - [ ] benchmark secp256k1 operations
 - [ ] document all functions, packages
-  - [ ] base58
+  - [x] base58
   - [ ] secp256k1
   - [ ] bip32
 - [x] Implement fast constant-time multiplication in F_p
