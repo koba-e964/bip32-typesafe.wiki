@@ -8,8 +8,9 @@ TODOs
 - Separate the following into packages:
   - [x] secp256k1
   - [x] base58
-- [ ] Make FE, Scalar and Compressed defined types 
+- [x] Make FE, Scalar and Compressed defined types
 - [x] benchmarking
+- [ ] benchmark secp256k1 operations
 - [x] Implement fast constant-time multiplication in F_p
   - https://github.com/openssh/openssh-portable/blob/V_9_1_P1/fe25519.c#L196
 - [ ] https://eprint.iacr.org/2015/1060.pdf
