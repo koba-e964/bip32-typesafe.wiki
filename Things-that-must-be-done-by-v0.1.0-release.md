@@ -1,7 +1,8 @@
 - Implement the following:
   - [x] reading base58-encoded keys
   - [x] error handling in `compress`
-- [ ] Avoid integer division because it's not constant-time
+- [x] Avoid integer division because it's not constant-time
+  - divisions with constant divisors are compiled into multiplications, so they are ok
 - Separate the following into packages:
   - [x] secp256k1
   - [x] base58
