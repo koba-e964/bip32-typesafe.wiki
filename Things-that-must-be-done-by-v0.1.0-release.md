@@ -12,7 +12,7 @@
   - [x] base58
   - [x] secp256k1
   - [x] bip32
-- [ ] Add README.md
+- [x] Add README.md
 - [x] Add LICENSE
 - [x] Implement fast constant-time multiplication in F_p
   - https://github.com/openssh/openssh-portable/blob/V_9_1_P1/fe25519.c#L196
